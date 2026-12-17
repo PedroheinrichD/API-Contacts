@@ -1,26 +1,8 @@
 import express, { Router } from 'express'
 import { readFile, writeFile } from 'fs/promises';
+import { inserirContato } from '../services/contacts.js';
 
 const router = Router();
-const DATA_RESOURCE = './Contacts.txt'
-
-// funçãp que guarda a lista de contatos
-async function inserirContato(name: string) {
-    let listName: string[] = []
-
-    try {
-        const data = await readFile('./Contacts.txt', {encoding: 'utf-8'});
-        listName = data.split('\n').filter(Boolean);
-    } catch (error) {
-        console.log(error);
-    }
-
-    const updateList = [...listName, name];
-    const listContact = updateList.join('\n')
-
-    await writeFile(DATA_RESOURCE, listContact );
-}
-
 
 // rota
 router.post("/", async (req, res) => {

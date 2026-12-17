@@ -1,16 +1,14 @@
 import express, { Router } from 'express'
-import { readFile } from 'fs/promises';
+import { getContacts } from '../services/contacts.js';
 
 const router = Router();
-const DATA_RESOURCE = './Contacts.txt'
 
 router.get('/', async (req, res) => {
     try {
-        const data = await readFile(DATA_RESOURCE, { encoding: 'utf8' })
-        const contacts = data.split('\n').filter(Boolean);
+        const contacts = await getContacts()
         res.status(200).json(contacts)
     } catch (error) {
-        console.log(error);
+        res.status(500).json({ error: "Erro ao listar contatos" });
     }
 });
 

@@ -7,8 +7,8 @@ const app = express();
 app.use(express.json()); // define a saída como json por padrao
 
 app.use('/', mainRouter);
-app.use('/contato', inserirContatoRouter);
-app.use('/contatos', listarContatosRouter);
+app.use('/contato', inserirContatoRouter); // POST
+app.use('/contatos', listarContatosRouter); // GET
 
 app.listen(3000, () => {
     console.log("Servidor rodando na porta 3000");
