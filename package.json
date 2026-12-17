@@ -1,0 +1,24 @@
+{
+  "name": "api-contacts",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/PedroheinrichD/API-Contacts#readme",
+  "bugs": {
+    "url": "https://github.com/PedroheinrichD/API-Contacts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PedroheinrichD/API-Contacts.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --import=tsx --watch src/server.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
