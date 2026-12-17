@@ -18,6 +18,8 @@
     "dev": "node --import=tsx --watch src/server.ts"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
