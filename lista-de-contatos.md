@@ -1,6 +1,6 @@
 API lista de contatos simples
 
-- Criar um novo contato
+- Criar um novo contato ✅
 - listar contatos
 - excluir um contato atraves do nome dele (por enquanto)
 
